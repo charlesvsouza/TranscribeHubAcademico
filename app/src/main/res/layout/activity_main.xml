@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/bg_primary"
+    android:padding="@dimen/spacing_md"
+    tools:context=".MainActivity">
+
+    <!-- Header com título e botões de ação -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="@dimen/spacing_lg">
+
+        <!-- Botão Voltar (Seta Circular) -->
+        <ImageButton
+            android:id="@+id/btn_back"
+            android:layout_width="@dimen/icon_button_size"
+            android:layout_height="@dimen/icon_button_size"
+            android:src="@drawable/ic_back_arrow"
+            android:background="@drawable/btn_back_circle"
+            android:scaleType="centerInside"
+            android:contentDescription="Voltar"
+            android:layout_marginRight="@dimen/spacing_md" />
+
+        <!-- Botão Sair (X Circular) -->
+
+        <TextView
+            style="@style/TextTitleLarge"
+            android:layout_width="229dp"
+            android:layout_height="wrap_content"
+            android:scaleType="centerInside"
+            android:layout_weight="1"
+            android:text="TranscribeHub" />
+
+        <ImageButton
+            android:id="@+id/btn_exit"
+            android:layout_width="@dimen/icon_button_size"
+            android:layout_height="@dimen/icon_button_size"
+            android:src="@drawable/ic_close"
+            android:background="@drawable/btn_close_circle"
+            android:scaleType="centerInside"
+            android:contentDescription="Sair" />
+    </LinearLayout>
+
+    <!-- Subtítulo -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Converta áudio/vídeo em texto"
+        style="@style/TextSubtitle"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="@dimen/spacing_xl" />
+
+    <!-- Botões de seleção -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="@dimen/spacing_lg">
+
+        <Button
+            android:id="@+id/btn_select_audio"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height"
+            android:layout_weight="1"
+            android:text="🎵 Áudio"
+            android:layout_marginRight="@dimen/spacing_sm"
+            style="@style/ButtonPrimary" />
+
+        <Button
+            android:id="@+id/btn_select_video"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height"
+            android:layout_weight="1"
+            android:text="🎬 Vídeo"
+            style="@style/ButtonPrimary" />
+    </LinearLayout>
+
+    <!-- Indicador de progresso -->
+    <LinearLayout
+        android:id="@+id/progress_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:background="@drawable/bg_transcription"
+        android:padding="@dimen/spacing_md"
+        android:layout_marginBottom="@dimen/spacing_lg">
+
+        <ProgressBar
+            android:id="@+id/progress_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="0"
+            style="@android:style/Widget.ProgressBar.Horizontal" />
+
+        <TextView
+            android:id="@+id/tv_progress_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Processando..."
+            style="@style/TextSubtitle"
+            android:layout_marginTop="@dimen/spacing_sm" />
+    </LinearLayout>
+
+    <!-- Área de transcrição -->
+    <TextView
+        android:id="@+id/tv_transcription"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="Transcrição aparecerá aqui..."
+        style="@style/TextBody"
+        android:padding="@dimen/spacing_md"
+        android:background="@drawable/bg_transcription"
+        android:scrollbars="vertical"
+        android:layout_marginBottom="@dimen/spacing_md" />
+
+    <!-- Botão Baixar PDF -->
+    <Button
+        android:id="@+id/btn_download_pdf"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/button_height"
+        android:text="📄 Baixar PDF"
+        android:enabled="false"
+        style="@style/ButtonPrimary" />
+
+</LinearLayout>

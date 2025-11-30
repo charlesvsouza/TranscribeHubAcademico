@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">TranscribeHub</string>
+
+    <!-- Strings para a tela "Sobre" -->
+    <string name="about_title">Sobre o TranscribeHub</string>
+    <string name="app_version">Versão: 1.0.0</string>
+    <string name="release_date">Lançamento: 20/12/2025</string>
+    <string name="author_name">Desenvolvido por: Charles Vasconcelos de Souza</string>
+    <string name="author_email">Email: charlesvsouza@hotmail.com</string>
+    <string name="author_github">GitHub: charlesvsouza</string>
+    <string name="app_description">TranscribeHub é um aplicativo inovador de transcrição de áudio e vídeo que utiliza inteligência artificial para converter conteúdo multimídia em texto com alta precisão. Desenvolvido com tecnologia de ponta, oferece uma experiência fluida e intuitiva para profissionais, estudantes e criadores de conteúdo que precisam converter seus arquivos de áudio e vídeo em texto de forma rápida e eficiente.</string>
+    <string name="contact_us">Entre em Contato</string>
+    <string name="visit_github">Visitar GitHub</string>
+
+    <!-- Outras strings do seu projeto (manter as existentes) -->
+    <!-- Exemplo: -->
+    <string name="welcome_message">Bem-vindo ao TranscribeHub!</string>
+    <string name="select_audio">Selecionar Áudio</string>
+    <string name="select_video">Selecionar Vídeo</string>
+    <string name="transcribe">Transcrever</string>
+    <string name="generate_pdf">Gerar PDF</string>
+    <string name="history">Histórico</string>
+    <string name="delete">Deletar</string>
+    <string name="loading">Carregando...</string>
+    <string name="transcribing">Transcrevendo...</string>
+    <string name="downloading_audio">Baixando áudio...</string>
+    <string name="error_message">Ocorreu um erro.</string>
+    <string name="permission_denied">Permissão negada. Por favor, conceda as permissões necessárias nas configurações do aplicativo.</string>
+    <string name="no_file_selected">Nenhum arquivo selecionado.</string>
+    <string name="pdf_generated_successfully">PDF gerado com sucesso em: %s</string>
+    <string name="pdf_generation_failed">Falha ao gerar PDF.</string>
+    <string name="transcription_saved">Transcrição salva no histórico.</string>
+    <string name="transcription_failed">Falha na transcrição.</string>
+    <string name="no_history_found">Nenhum histórico encontrado.</string>
+    <string name="clear_history">Limpar Histórico</string>
+    <string name="confirm_clear_history">Tem certeza que deseja limpar todo o histórico?</string>
+    <string name="yes">Sim</string>
+    <string name="no">Não</string>
+    <string name="history_cleared">Histórico limpo.</string>
+    <string name="share_transcription">Compartilhar Transcrição</string>
+    <string name="share_pdf">Compartilhar PDF</string>
+    <string name="file_not_found">Arquivo não encontrado.</string>
+    <string name="processing_file">Processando arquivo...</string>
+    <string name="transcription_result">Resultado da Transcrição</string>
+    <string name="save_transcription">Salvar Transcrição</string>
+    <string name="back_to_main">Voltar</string>
+    <string name="about">Sobre</string>
+    <string name="settings">Configurações</string>
+    <string name="privacy_policy">Política de Privacidade</string>
+    <string name="terms_of_service">Termos de Serviço</string>
+    <string name="rate_app">Avaliar Aplicativo</string>
+    <string name="feedback">Enviar Feedback</string>
+    <string name="app_icon_description">Ícone do aplicativo TranscribeHub</string>
+    <string name="progress_downloading">Baixando: %d%%</string>
+    <string name="progress_transcribing">Transcrevendo...</string>
+    <string name="progress_generating_pdf">Gerando PDF...</string>
+    <string name="error_no_internet">Sem conexão com a internet. Verifique sua conexão e tente novamente.</string>
+    <string name="error_server_unavailable">Servidor indisponível. Tente novamente mais tarde.</string>
+    <string name="error_invalid_file_format">Formato de arquivo inválido. Por favor, selecione um arquivo de áudio ou vídeo válido.</string>
+    <string name="error_file_too_large">Arquivo muito grande. Por favor, selecione um arquivo menor.</string>
+    <string name="error_unknown">Ocorreu um erro desconhecido. Tente novamente.</string>
+    <string name="notification_channel_name">Notificações de Transcrição</string>
+    <string name="notification_channel_description">Notificações de progresso e conclusão de transcrição.</string>
+    <string name="notification_title_downloading">Download em andamento</string>
+    <string name="notification_title_transcribing">Transcrição em andamento</string>
+    <string name="notification_title_completed">Transcrição concluída</string>
+    <string name="notification_text_downloading">Baixando arquivo de mídia...</string>
+    <string name="notification_text_transcribing">Processando seu arquivo de mídia...</string>
+    <string name="notification_text_completed">Sua transcrição está pronta!</string>
+    <string name="notification_text_failed">Falha na transcrição.</string>
+    <string name="notification_action_view">Ver</string>
+    <string name="notification_action_retry">Tentar novamente</string>
+    <string name="notification_action_cancel">Cancelar</string>
+    <string name="notification_action_share">Compartilhar</string>
+    <string name="notification_action_delete">Excluir</string>
+    <string name="notification_action_save">Salvar</string>
+    <string name="notification_action_open_app">Abrir aplicativo</string>
+    <string name="notification_action_open_pdf">Abrir PDF</string>
+</resources>

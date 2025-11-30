@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cores Primárias -->
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- Cores Básicas -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="red_500">#FFFF0000</color>
+    <color name="gray_400">#FFBDBDBD</color>
+    <color name="gray_600">#FF757575</color>
+
+    <!-- Cores de Texto -->
+    <color name="text_color">#FF212121</color>
+    <color name="text_color_secondary">#FF757575</color>
+    <color name="hint_color">#FFBDBDBD</color>
+
+    <!-- Cores de Fundo -->
+    <color name="background_color">#FFFFFFFF</color>
+    <color name="surface_color">#FFF5F5F5</color>
+
+    <!-- Cores de Status -->
+    <color name="success_color">#FF4CAF50</color>
+    <color name="error_color">#FFF44336</color>
+    <color name="warning_color">#FFFF9800</color>
+    <color name="info_color">#FF2196F3</color>
+
+    <!-- Cores de UI -->
+    <color name="button_color">#FF6200EE</color>
+    <color name="button_text_color">#FFFFFFFF</color>
+    <color name="divider_color">#FFEEEEEE</color>
+    <color name="card_background">#FFFFFFFF</color>
+    <color name="card_shadow">#29000000</color> <!-- #00000029 -->
+    <!-- Cores de Fundo (Background) -->
+    <color name="bg_primary">#FFFFFFFF</color>
+    <color name="bg_secondary">#FFF5F5F5</color>
+    <color name="bg_tertiary">#FFEEEEEE</color>
+
+    <!-- Cores de Accent e Error -->
+    <color name="accent">#FF6200EE</color>
+    <color name="error">#FFF44336</color>
+    <!-- Cores adicionais -->
+    <color name="green_500">#FF4CAF50</color>
+    <color name="gray_700">#FF424242</color>
+    <!-- Cores de Texto Secundário -->
+    <color name="text_secondary">#FF757575</color>
+    <!-- Cores Material Design 3 -->
+    <color name="primary">#FF6200EE</color>
+    <color name="secondary">#FF03DAC5</color>
+    <color name="tertiary">#FFFF0000</color>
+    <color name="surface">#FFFFFFFF</color>
+    <!-- Já existe error_color acima, mas para MD3 específico -->
+    <color name="md3_error">#FFF44336</color>
+</resources>
